@@ -5,6 +5,9 @@
             "5": "minecraft:mangrove_slab"
         }
     },
+    "stonecutter": {
+        "ingredient": "minecraft:mangrove_planks"
+    },
     "name": "Mangrove Mosaic",
     "attributes": {
         "stack_size": 64,

@@ -162,6 +162,33 @@
 	grid-template-areas: "slot1 slot2 slot3 arrow slot0";
 }
 
+.stonecutting {
+	img {
+		width: 100%;
+		height: auto;
+		image-rendering: optimizeSpeed;
+		image-rendering: -webkit-optimize-contrast;
+		image-rendering: optimize-contrast;
+		image-rendering: -moz-crisp-edges;
+		image-rendering: -o-crisp-edges;
+		image-rendering: crisp-edges;
+		image-rendering: pixelated;
+		-ms-interpolation-mode: nearest-neighbor;
+	}
+
+	.invslot-item.slot2 {
+		background-color: #a09172;
+		border-color: #e0ca9f #544c3b #544c3b #e0ca9f;
+	}
+	
+	padding: 16px 36px;
+	display: grid;
+	grid-template-columns: repeat(4, 36px);
+	grid-template-areas:
+	". slot2 . ."
+	"slot1 arrow arrow slot0";
+}
+
 .arrow {
 	grid-area: arrow;
 	max-height: 32px;

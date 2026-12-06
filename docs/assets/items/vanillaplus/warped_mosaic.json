@@ -5,6 +5,9 @@
             "5": "minecraft:warped_slab"
         }
     },
+    "stonecutter": {
+        "ingredient": "minecraft:warped_planks"
+    },
     "name": "Warped Mosaic",
     "attributes": {
         "stack_size": 64,

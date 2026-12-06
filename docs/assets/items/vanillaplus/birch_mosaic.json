@@ -5,6 +5,9 @@
             "5": "minecraft:birch_slab"
         }
     },
+    "stonecutter": {
+        "ingredient": "minecraft:birch_planks"
+    },
     "name": "Birch Mosaic",
     "attributes": {
         "stack_size": 64,

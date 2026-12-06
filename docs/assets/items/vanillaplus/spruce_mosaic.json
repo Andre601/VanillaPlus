@@ -5,6 +5,9 @@
             "5": "minecraft:spruce_slab"
         }
     },
+    "stonecutter": {
+        "ingredient": "minecraft:spruce_planks"
+    },
     "name": "Spruce Mosaic",
     "attributes": {
         "stack_size": 64,

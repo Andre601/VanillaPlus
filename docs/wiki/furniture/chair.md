@@ -5,7 +5,20 @@ item_icon: vanillaplus/white_oak_chair
 
 # Chair
 
-{{ infobox("vanillaplus:acacia_chair", "vanillaplus:bamboo_chair", "vanillaplus:birch_chair", "vanillaplus:cherry_chair", "vanillaplus:crimson_chair", "vanillaplus:dark_oak_chair", "vanillaplus:jungle_chair", "vanillaplus:mangrove_chair", "vanillaplus:oak_chair", "vanillaplus:pale_oak_chair", "vanillaplus:spruce_chair", "vanillaplus:warped_chair") }}
+{{ infobox(
+    "vanillaplus:acacia_chair",
+    "vanillaplus:bamboo_chair",
+    "vanillaplus:birch_chair",
+    "vanillaplus:cherry_chair",
+    "vanillaplus:crimson_chair",
+    "vanillaplus:dark_oak_chair",
+    "vanillaplus:jungle_chair",
+    "vanillaplus:mangrove_chair",
+    "vanillaplus:oak_chair",
+    "vanillaplus:pale_oak_chair",
+    "vanillaplus:spruce_chair",
+    "vanillaplus:warped_chair"
+) }}
 
 **Chair** is a furniture that can be placed and allow players to sit on it.
 
@@ -20,18 +33,53 @@ Holding the sneak button will dismount the player from the chair.
 
 ### Crafting
 
-{{ crafting_recipe("vanillaplus:acacia_chair", footer=False) }}
-{{ crafting_recipe("vanillaplus:bamboo_chair", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:birch_chair", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:cherry_chair", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:crimson_chair", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:dark_oak_chair", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:jungle_chair", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:mangrove_chair", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:oak_chair", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:pale_oak_chair", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:spruce_chair", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:warped_chair", header=False) }}
+/// tab | Acacia Chair
+{{ crafting_recipe("vanillaplus:acacia_chair") }}
+///
+
+/// tab | Bamboo Chair
+{{ crafting_recipe("vanillaplus:bamboo_chair") }}
+///
+
+/// tab | Birch Chair
+{{ crafting_recipe("vanillaplus:birch_chair") }}
+///
+
+/// tab | Cherry Chair
+{{ crafting_recipe("vanillaplus:cherry_chair") }}
+///
+
+/// tab | Crimson Chair
+{{ crafting_recipe("vanillaplus:crimson_chair") }}
+///
+
+/// tab | Dark Oak Chair
+{{ crafting_recipe("vanillaplus:dark_oak_chair") }}
+///
+
+/// tab | Jungle Chair
+{{ crafting_recipe("vanillaplus:jungle_chair") }}
+///
+
+/// tab | MangroveChair
+{{ crafting_recipe("vanillaplus:mangrove_chair") }}
+///
+
+/// tab | Oak Chair
+{{ crafting_recipe("vanillaplus:oak_chair") }}
+///
+
+/// tab | Pale Oak Chair
+{{ crafting_recipe("vanillaplus:pale_oak_chair") }}
+///
+
+/// tab | Spruce Chair
+{{ crafting_recipe("vanillaplus:spruce_chair") }}
+///
+
+/// tab | Warped Chair
+{{ crafting_recipe("vanillaplus:warped_chair") }}
+///
 
 ## Advancements
 

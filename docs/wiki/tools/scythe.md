@@ -5,7 +5,15 @@ item_icon: vanillaplus/wooden_scythe
 
 # Scythe
 
-{{ infobox("vanillaplus:wooden_scythe", "vanillaplus:stone_scythe", "vanillaplus:golden_scythe", "vanillaplus:copper_scythe", "vanillaplus:iron_scythe", "vanillaplus:diamond_scythe", "vanillaplus:netherite_scythe") }}
+{{ infobox(
+    "vanillaplus:wooden_scythe",
+    "vanillaplus:stone_scythe",
+    "vanillaplus:golden_scythe",
+    "vanillaplus:copper_scythe",
+    "vanillaplus:iron_scythe",
+    "vanillaplus:diamond_scythe",
+    "vanillaplus:netherite_scythe"
+) }}
 
 **Scythe** is a tool that allows you to harvest multiple crops and plants simultaneously.
 
@@ -21,12 +29,29 @@ Only blocks that match one of the following criteria will be broken, with non-ma
 
 ### Crafting
 
-{{ crafting_recipe("vanillaplus:wooden_scythe", footer=False) }}
-{{ crafting_recipe("vanillaplus:stone_scythe", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:golden_scythe", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:copper_scythe", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:iron_scythe", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:diamond_scythe", header=False) }}
+/// tab | Wooden Scythe
+{{ crafting_recipe("vanillaplus:wooden_scythe") }}
+///
+
+/// tab | Stone Scythe
+{{ crafting_recipe("vanillaplus:stone_scythe") }}
+///
+
+/// tab | Golden Scythe
+{{ crafting_recipe("vanillaplus:golden_scythe") }}
+///
+
+/// tab | Copper Scythe
+{{ crafting_recipe("vanillaplus:copper_scythe") }}
+///
+
+/// tab | Iron Scythe
+{{ crafting_recipe("vanillaplus:iron_scythe") }}
+///
+
+/// tab | Diamond Scythe
+{{ crafting_recipe("vanillaplus:diamond_scythe") }}
+///
 
 ### Smithing
 

@@ -5,6 +5,9 @@
             "5": "minecraft:oak_slab"
         }
     },
+    "stonecutter": {
+        "ingredient": "minecraft:oak_planks"
+    },
     "name": "Oak Mosaic",
     "attributes": {
         "stack_size": 64,

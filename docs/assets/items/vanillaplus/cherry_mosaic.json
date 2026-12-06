@@ -5,6 +5,9 @@
             "5": "minecraft:cherry_slab"
         }
     },
+    "stonecutter": {
+        "ingredient": "minecraft:cherry_planks"
+    },
     "name": "Cherry Mosaic",
     "attributes": {
         "stack_size": 64,

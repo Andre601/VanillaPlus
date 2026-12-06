@@ -5,7 +5,20 @@ item_icon: vanillaplus/white_oak_table
 
 # Table
 
-{{ infobox("vanillaplus:acacia_table", "vanillaplus:bamboo_table", "vanillaplus:birch_table", "vanillaplus:cherry_table", "vanillaplus:crimson_table", "vanillaplus:dark_oak_table", "vanillaplus:jungle_table", "vanillaplus:mangrove_table", "vanillaplus:oak_table", "vanillaplus:pale_oak_table", "vanillaplus:spruce_table", "vanillaplus:warped_table") }}
+{{ infobox(
+    "vanillaplus:acacia_table",
+    "vanillaplus:bamboo_table",
+    "vanillaplus:birch_table",
+    "vanillaplus:cherry_table",
+    "vanillaplus:crimson_table",
+    "vanillaplus:dark_oak_table",
+    "vanillaplus:jungle_table",
+    "vanillaplus:mangrove_table",
+    "vanillaplus:oak_table",
+    "vanillaplus:pale_oak_table",
+    "vanillaplus:spruce_table",
+    "vanillaplus:warped_table"
+) }}
 
 **Table** is a furniture that can be placed as a decorative piece.
 
@@ -15,18 +28,53 @@ The Item exists in all 12 wood types and all 16 wool color variants, allowing ov
 
 ### Crafting
 
-{{ crafting_recipe("vanillaplus:acacia_table", footer=False) }}
-{{ crafting_recipe("vanillaplus:bamboo_table", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:birch_table", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:cherry_table", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:crimson_table", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:dark_oak_table", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:jungle_table", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:mangrove_table", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:oak_table", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:pale_oak_table", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:spruce_table", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:warped_table", header=False) }}
+/// tab | Acacia Table
+{{ crafting_recipe("vanillaplus:acacia_table") }}
+///
+
+/// tab | Bamboo Table
+{{ crafting_recipe("vanillaplus:bamboo_table") }}
+///
+
+/// tab | Birch Table
+{{ crafting_recipe("vanillaplus:birch_table") }}
+///
+
+/// tab | Cherry Table
+{{ crafting_recipe("vanillaplus:cherry_table") }}
+///
+
+/// tab | Crimson Table
+{{ crafting_recipe("vanillaplus:crimson_table") }}
+///
+
+/// tab | Dark Oak Table
+{{ crafting_recipe("vanillaplus:dark_oak_table") }}
+///
+
+/// tab | Jungle Table
+{{ crafting_recipe("vanillaplus:jungle_table") }}
+///
+
+/// tab | Mangrove Table
+{{ crafting_recipe("vanillaplus:mangrove_table") }}
+///
+
+/// tab | Oak Table
+{{ crafting_recipe("vanillaplus:oak_table") }}
+///
+
+/// tab | Pale Oak Table
+{{ crafting_recipe("vanillaplus:pale_oak_table") }}
+///
+
+/// tab | Spruce Table
+{{ crafting_recipe("vanillaplus:spruce_table") }}
+///
+
+/// tab | Warped Table
+{{ crafting_recipe("vanillaplus:warped_table") }}
+///
 
 ## Data Values
 

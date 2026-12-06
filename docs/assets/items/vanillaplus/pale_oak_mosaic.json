@@ -5,6 +5,9 @@
             "5": "minecraft:pale_oak_slab"
         }
     },
+    "stonecutter": {
+        "ingredient": "minecraft:pale_oak_planks"
+    },
     "name": "Pale Oak Mosaic",
     "attributes": {
         "stack_size": 64,

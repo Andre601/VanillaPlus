@@ -5,6 +5,9 @@
             "5": "minecraft:jungle_slab"
         }
     },
+    "stonecutter": {
+        "ingredient": "minecraft:jungle_planks"
+    },
     "name": "Jungle Mosaic",
     "attributes": {
         "stack_size": 64,

@@ -25,6 +25,10 @@ VanillaPlus provides a collection of Custom Mechanics to enhance the gameplay ex
     
     Lava Fishing is a unique mechanic, allowing you to fish in Lava in the Nether Dimension using a [[Iron Fishing Rod]].
 
+-   ### [[Stonecutter]]
+    
+    The Stonecutter received some additional recipes and changes on the server.
+
 -   ### [[Tags]]
     
     VanillaPlus adds custom tags that are used for various features.

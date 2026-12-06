@@ -5,6 +5,9 @@
             "5": "minecraft:dark_oak_slab"
         }
     },
+    "stonecutter": {
+        "ingredient": "minecraft:dark_oak_planks"
+    },
     "name": "Dark Oak Mosaic",
     "attributes": {
         "stack_size": 64,

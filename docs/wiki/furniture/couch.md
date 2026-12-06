@@ -5,7 +5,20 @@ item_icon: vanillaplus/white_oak_couch
 
 # Couch
 
-{{ infobox("vanillaplus:acacia_couch", "vanillaplus:bamboo_couch", "vanillaplus:birch_couch", "vanillaplus:cherry_couch", "vanillaplus:crimson_couch", "vanillaplus:dark_oak_couch", "vanillaplus:jungle_couch", "vanillaplus:mangrove_couch", "vanillaplus:oak_couch", "vanillaplus:pale_oak_couch", "vanillaplus:spruce_couch", "vanillaplus:warped_couch") }}
+{{ infobox(
+    "vanillaplus:acacia_couch",
+    "vanillaplus:bamboo_couch",
+    "vanillaplus:birch_couch",
+    "vanillaplus:cherry_couch",
+    "vanillaplus:crimson_couch",
+    "vanillaplus:dark_oak_couch",
+    "vanillaplus:jungle_couch",
+    "vanillaplus:mangrove_couch",
+    "vanillaplus:oak_couch",
+    "vanillaplus:pale_oak_couch",
+    "vanillaplus:spruce_couch",
+    "vanillaplus:warped_couch"
+) }}
 
 **Couch** is a furniture that can be placed and allow players to sit on it.
 When placed next to each other will the benches of the same type connect similar to Stairs in Minecraft.
@@ -21,18 +34,53 @@ Holding the sneak button while sitting will dismount the player from the couch.
 
 ### Crafting
 
-{{ crafting_recipe("vanillaplus:acacia_couch", footer=False) }}
-{{ crafting_recipe("vanillaplus:bamboo_couch", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:birch_couch", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:cherry_couch", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:crimson_couch", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:dark_oak_couch", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:jungle_couch", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:mangrove_couch", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:oak_couch", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:pale_oak_couch", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:spruce_couch", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:warped_couch", header=False) }}
+/// tab | Acacia Couch
+{{ crafting_recipe("vanillaplus:acacia_couch") }}
+///
+
+/// tab | Bamboo Couch
+{{ crafting_recipe("vanillaplus:bamboo_couch") }}
+///
+
+/// tab | Birch Couch
+{{ crafting_recipe("vanillaplus:birch_couch") }}
+///
+
+/// tab | Cherry Couch
+{{ crafting_recipe("vanillaplus:cherry_couch") }}
+///
+
+/// tab | Crimson Couch
+{{ crafting_recipe("vanillaplus:crimson_couch") }}
+///
+
+/// tab | Dark Oak Couch
+{{ crafting_recipe("vanillaplus:dark_oak_couch") }}
+///
+
+/// tab | Jungle Couch
+{{ crafting_recipe("vanillaplus:jungle_couch") }}
+///
+
+/// tab | Mangrove Couch
+{{ crafting_recipe("vanillaplus:mangrove_couch") }}
+///
+
+/// tab | Oak Couch
+{{ crafting_recipe("vanillaplus:oak_couch") }}
+///
+
+/// tab | Pale Oak Couch
+{{ crafting_recipe("vanillaplus:pale_oak_couch") }}
+///
+
+/// tab | Spruce Couch
+{{ crafting_recipe("vanillaplus:spruce_couch") }}
+///
+
+/// tab | Warped Couch
+{{ crafting_recipe("vanillaplus:warped_couch") }}
+///
 
 ## Advancements
 

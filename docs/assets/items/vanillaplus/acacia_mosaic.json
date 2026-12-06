@@ -5,6 +5,9 @@
             "5": "minecraft:acacia_slab"
         }
     },
+    "stonecutter": {
+        "ingredient": "minecraft:acacia_planks"
+    },
     "name": "Acacia Mosaic",
     "attributes": {
         "stack_size": 64,

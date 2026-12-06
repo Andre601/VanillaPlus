@@ -5,7 +5,12 @@ item_icon: vanillaplus/iron_powder
 
 # Powder
 
-{{ infobox("vanillaplus:bauxite_powder", "vanillaplus:copper_powder", "vanillaplus:gold_powder", "vanillaplus:iron_powder") }}
+{{ infobox(
+    "vanillaplus:bauxite_powder",
+    "vanillaplus:copper_powder",
+    "vanillaplus:gold_powder",
+    "vanillaplus:iron_powder"
+) }}
 
 **Powder** is an item that exists for Bauxite, Copper, Gold and Iron.  
 It can be crafted from the Raw ores using the [[Mortar]] and allows you to double the ingot produce you usually get from a raw ore.
@@ -18,10 +23,21 @@ The different powder can be put into a Furnace or Blast Furnace to smelt them in
 
 ### Crafting
 
-{{ crafting_recipe("vanillaplus:bauxite_powder", footer=False) }}
-{{ crafting_recipe("vanillaplus:copper_powder", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:gold_powder", header=False, footer=False) }}
-{{ crafting_recipe("vanillaplus:iron_powder", header=False) }}
+/// tab | Bauxite Powder
+{{ crafting_recipe("vanillaplus:bauxite_powder") }}
+///
+
+/// tab | Copper Powder
+{{ crafting_recipe("vanillaplus:copper_powder") }}
+///
+
+/// tab | Gold Powder
+{{ crafting_recipe("vanillaplus:gold_powder") }}
+///
+
+/// tab | Iron Powder
+{{ crafting_recipe("vanillaplus:iron_powder") }}
+///
 
 ## Data Values
 

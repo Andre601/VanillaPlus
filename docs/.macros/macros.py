@@ -62,7 +62,7 @@ def define_env(env):
         return '\n'.join(strings)
 
     @env.macro
-    def crafting_recipe(id: str, header = True, footer = True) -> str:
+    def crafting_recipe(id: str, header: bool = True, footer: bool = True) -> str:
         """Generates a table displaying the required materials and also a crafting table example.
         
         This function performs the following checks in order:
@@ -212,7 +212,7 @@ def define_env(env):
         return '\n'.join(strings)
 
     @env.macro
-    def smithing_recipe(id: str, header = True, footer = True) -> str:
+    def smithing_recipe(id: str, header: bool = True, footer: bool = True) -> str:
         """Generates a table displaying the required materials and also a smithing recipe display.
         
         This function performs the following checks in order:
@@ -335,7 +335,7 @@ def define_env(env):
         return '\n'.join(strings)
     
     @env.macro
-    def smelting_recipe(id: str, header = True, footer = True) -> str:
+    def smelting_recipe(id: str, header: bool = True, footer: bool = True) -> str:
         """Generates a table displaying the required materials and also a smelting recipe display.
         
         This function performs the following checks in order:
@@ -435,7 +435,99 @@ def define_env(env):
         return '\n'.join(strings)
     
     @env.macro
-    def advancement(id: str, header = True, footer = True) -> str:
+    def stonecutter_recipe(id: str, header: bool = True, footer: bool = True) -> str:
+        """Generates a table displaying the required material and selected block for a stonecutter recipe.
+        
+        This function performs the following checks in order:
+        
+        - Looks for docs/assets/items/{namespace}/{item}.json with {namespace} and {item} being obtained from the id parameter.
+        - Looks for a "stonecutter" entry with a "ingredient" key.
+        
+        Parameters:
+            id (str): ID of the item to display in the format namespace:id. Omitting namespace assumes the minecraft namespace.
+            header (bool): Whether to include the <table>, <thead>, header rows and <tbody> tags in the table. (default True).
+            footer (bool): Whether to include the </tbody> and </table> tags in the table. (default True).
+            
+        Returns:
+            String containing an Admonition Warning div if something is missing, or the actual table HTML.
+        
+        """
+        if not id:
+            return admo_warning("No ID specified!")
+        
+        result = get_item_path(id)
+        if not result:
+            return admo_warning(f"No Item found for <code>{id}</code>!")
+        
+        json_data = read_json(f"docs/assets/items/{result}.json")
+        if not json_data:
+            return admo_warning(f"Couldn't find <code>assets/items/{result}.json</code>!")
+        
+        stonecutting = json_data.get("stonecutter")
+        if not stonecutting:
+            return admo_warning(f"No stonecutter recipe found for <code>{id}</code>!")
+        
+        if not stonecutting.get("ingredient"):
+            return admo_warning(f"Stonecutter recipe for <code>{id}</code> does not contain a <code>ingredient</code> key!")
+        
+        ingredient_path = get_item_path(stonecutting.get("ingredient"))
+        ingredient = read_json(f"docs/assets/items/{ingredient_path}.json")
+        if not ingredient:
+            return admo_warn(f"Couldn't find ingredient <code>assets/items/{ingredient_path}.json</code> for <code>{id}</code>!")
+        
+        strings = [
+            "<table>",
+            "<thead>",
+            "<tr>",
+            "<th>Ingredient</th>",
+            "<th>Stonecutter Recipe</th>",
+            "</tr>",
+            "</thead>",
+            "<tbody>",
+            "<tr>",
+            "<td>"
+        ] if header else [
+            "<tr>",
+            "<td>"
+        ]
+
+        strings.extend([
+            ingredient["name"],
+            "</td>",
+            "<td>",
+            '<div class="stonecutting tooltips">',
+            ''.join([
+                f'<span class="invslot-item slot0" data-minetip-title="{json_data["name"]}"',
+                f' data-minetip-text="{json_data["lore"]}">' if "lore" in json_data else ">",
+                f'<img src="/assets/img/items/{result}.png" class="no-glight" loading="lazy" alt="{id}">',
+                f'<div class="quantity">{stonecutting["amount"]}</div>' if isinstance(stonecutting.get("amount"), int) and stonecutting["amount"] > 1 else ""
+                "</span>"
+            ]),
+            ''.join([
+                f'<span class="invslot-item slot1" data-minetip-title="{ingredient["name"]}"',
+                f' data-minetip-text="{ingredient["lore"]}">' if "lore" in ingredient else ">",
+                f'<img src="/assets/img/items/{ingredient_path}.png" class="no-glight" loading="lazy" alt="{ingredient_path.replace('/', ':')}">',
+                "</span>"
+            ]),
+            ''.join([
+                f'<span class="invslot-item slot2" data-minetip-title="{json_data["name"]}"',
+                f' data-minetip-text="{json_data["lore"]}">' if "lore" in json_data else ">",
+                f'<img src="/assets/img/items/{result}.png" class="no-glight" loading="lazy" alt="{id}">',
+                "</span>"
+            ]),
+            '<img src="/assets/img/recipes/arrow.png" class="arrow" alt="" draggable="false">',
+            "</div>",
+            "</td>",
+            "</tr>"
+        ])
+
+        if footer:
+            strings.extend(["</tbody>", "</table>"])
+        
+        return "\n".join(strings)
+    
+    @env.macro
+    def advancement(id: str, header: bool = True, footer: bool = True) -> str:
         """Generates a table displaying an advancement with its icon, name, description and actual requirement (if provided).
         
         This function performs the following checks in order:
