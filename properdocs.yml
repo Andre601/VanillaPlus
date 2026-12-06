@@ -102,6 +102,7 @@ markdown_extensions:
   - pymdownx.blocks.tab:
       alternate_style: true
       slugify: !!python/object/apply:pymdownx.slugs.slugify {kwds: {case: lower}}
+      separator: "_"
   - pymdownx.blocks.html:
   - pymdownx.blocks.caption:
 
